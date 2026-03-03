@@ -1,6 +1,6 @@
 import blogapp from "../assets/images/blogg.png";
 import movieManiac from "../assets/images/movieimage.png";
-import greenStack from "../assets/images/GreenCart.png";
+import signalist from "../assets/images/signalist.png";
 import "../assets/styles/Project.scss";
 
 function Project() {
@@ -10,31 +10,31 @@ function Project() {
       <div className="projects-grid">
         <div className="project">
           <a
-            href="https://green-stack-opal.vercel.app/"
+            href="https://stock-project-blue-two.vercel.app/"
             target="_blank"
             rel="noreferrer"
           >
             <img
-              src={greenStack}
+              src={signalist}
               className="zoom"
               alt="thumbnail"
               width="100%"
             />
           </a>
           <a
-            href="https://green-stack-opal.vercel.app/"
+            href="https://stock-project-blue-two.vercel.app/"
             target="_blank"
             rel="noreferrer"
           >
-            <h2>Green Stack</h2>
+            <h2>Signalist  App</h2>
           </a>
           <p>
-            Developed a grocery e-commerce application with a seller dashboard
-            for adding products, integrated Google authentication, and user
-            login functionality. Users can browse items, view images, add
-            products to their cart, and place orders using Cash on Delivery or
-            Stripe payment. The platform also features a 'Best Sellers' section
-            and a smooth user experience throughout
+            Architected a high-performance stock tracking platform using Next.js 16 and TypeScript for real-time market monitoring
+            and analytics.
+            Integrated Inngest to implement reliable serverless background jobs for automated daily market summaries and real-time price
+            alerts.
+            Designed scalable, reusable frontend components and optimized performance for fast data rendering and seamless user
+            experience
           </p>
         </div>
         <div className="project">
